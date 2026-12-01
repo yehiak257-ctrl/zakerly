@@ -1,11 +1,44 @@
-# ذاكرلي (واجهة أمامية، بيانات تجريبية)
-Vue 3 + Vite + Vue Router. بدون باك إند.
+# Zakerly Frontend
 
-## التشغيل
-    npm install
-    npm run dev      # افتح الرابط اللي يظهر
-    npm run build    # يطلع مجلد dist
+Vue 3 + Vite single page app for Zakerly.
 
-- الوضع الداكن: زر في أسفل القائمة الجانبية، ويتحفظ في المتصفح.
-- الرصيد التجريبي: كل سؤال في الشات بيخصم 1، وشراء باقة بيزوّد الرصيد (محفوظ في المتصفح).
-- البيانات التجريبية كلها في src/store.js.
+## Features
+
+- Register and login
+- Upload files by subject and see their processing status
+- Chat with your files
+- Take exams generated from your files
+- Plans, usage, and manual payment requests
+- Admin panel
+- Arabic and English (RTL and LTR), dark mode
+
+## Structure
+
+```
+src/
+  views/        Home, Login, Register, Files, Chat, Exam, Usage, Buy, Admin, NotFound
+  components/   ExamRunner, Icon, Logo
+  api.js        API calls
+  store.js      shared state
+  i18n.js       translations
+  main.js       app entry
+```
+
+## Run
+
+The backend must be running at `http://localhost:8000/api/v1`.
+
+```
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173`.
+
+## Build
+
+```
+npm run build
+```
+
+The output is in `dist/`.
